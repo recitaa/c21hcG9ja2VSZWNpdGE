@@ -12,7 +12,76 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Recita =====
-[1]Recita      |04:00:50 | 04-12-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Recita      |11:39:55 | 05-12-2026| login OK @recitamarini | score=3950 rank=1666
+[1]Recita      |11:39:55 | 05-12-2026| serverTime=2026-12-05T11:39:55.000Z local=2026-12-05T11:39:55.145Z
+--> [1]Recita menjalankan: Claim Daily
+[1]Recita      |11:39:56 | 05-12-2026| daily: OK +10 poin score=3960
+--> [1]Recita menjalankan: Auto All Tasks (10 pending)
+[1]Recita      |11:39:58 | 05-12-2026| [1/10] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178412948013125
+[1]Recita      |11:39:58 | 05-12-2026| delay 10s...
+[1]Recita      |11:40:09 | 05-12-2026| [2/10] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178716416449166
+[1]Recita      |11:40:09 | 05-12-2026| delay 10s...
+[1]Recita      |11:40:21 | 05-12-2026| [3/10] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178681466196627
+[1]Recita      |11:40:21 | 05-12-2026| delay 10s...
+[1]Recita      |11:40:33 | 05-12-2026| [4/10] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178771575339743
+[1]Recita      |11:40:33 | 05-12-2026| delay 10s...
+[1]Recita      |11:40:44 | 05-12-2026| [5/10] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178688038918301
+[1]Recita      |11:40:44 | 05-12-2026| delay 10s...
+[1]Recita      |11:40:56 | 05-12-2026| [6/10] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178657473795952
+[1]Recita      |11:40:56 | 05-12-2026| delay 10s...
+[1]Recita      |11:41:08 | 05-12-2026| [7/10] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178927945692471
+[1]Recita      |11:41:08 | 05-12-2026| delay 10s...
+[1]Recita      |11:41:19 | 05-12-2026| [8/10] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178842601287944
+[1]Recita      |11:41:19 | 05-12-2026| delay 10s...
+[1]Recita      |11:41:31 | 05-12-2026| [9/10] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129179088242213247
+[1]Recita      |11:41:31 | 05-12-2026| delay 10s...
+[1]Recita      |11:41:43 | 05-12-2026| [10/10] 70790657 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/recitamarini/status/2129178867920850777
+[1]Recita      |11:41:43 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Recita      |11:41:44 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/recitamarini/status/2129179035519304799
+--> [1]Recita menjalankan: Watch Anime
+[1]Recita      |11:41:44 | 05-12-2026| watch: semua video sudah completed
+--> [1]Recita menjalankan: Read Article
+[1]Recita      |11:41:45 | 05-12-2026| news: 35/38 artikel selesai dibaca
+[1]Recita      |11:41:45 | 05-12-2026| mint eligibility: {"userId":"2010504810920103936","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@recitamarini","status":"submitted","revision":"df08cfbb-23e1-4847-8400-86bd21cb3
+[1]Recita      |11:41:52 | 05-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
+[1]Recita      |11:42:01 | 05-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
+[1]Recita      |11:42:09 | 05-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
+--> [1]Recita menjalankan: Quiz Anime
+--> [1]Recita menjalankan: Music Missions (realtime, bisa lama!)
+[1]Recita      |11:42:12 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Recita      |11:42:13 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Recita      |11:42:13 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Recita      |11:42:13 | 05-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Recita menjalankan: Claim Missions
+[1]Recita      |11:42:13 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Recita      |11:42:13 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Recita      |11:42:13 | 05-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Recita menjalankan: Check Eligibility
+
+--- eligibility [1]Recita ---
+  @recitamarini | score=3950 rank=1666
+  tasks    [#######-------------] 5/15
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 38/38
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Recita menjalankan: Read Manga
+[1]Recita      |11:42:17 | 05-12-2026| manga: 0/13 chapter belum completed
+--> [1]Recita menjalankan: Get Gift
+[1]Recita      |11:42:19 | 05-12-2026| gift: 3/12 belum diterima
+[1]Recita      |11:42:19 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Recita      |11:42:22 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Recita      |11:42:24 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+--> [1]Recita menjalankan: Setup Profile
+[1]Recita      |11:42:27 | 05-12-2026| profile: bio="https://x.com/recitamarini" fav=kagura rewardAt=1791694632
+[1]Recita      |11:42:27 | 05-12-2026| profile: bonus sudah diklaim, skip
+--> [1]Recita menjalankan: Bind Wallet
+[1]Recita      |11:42:27 | 05-12-2026| wallet: sudah terikat CrGmdXLusZ... (solana)
 
 == RINGKASAN ==
-- Recita: daily=- | tasks OK 0/0
+- Recita: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
